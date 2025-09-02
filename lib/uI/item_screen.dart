@@ -57,7 +57,7 @@ class ItemList extends ConsumerWidget {
                     IconButton(
                       icon: const Icon(Icons.edit),
                       onPressed: () {
-                        Navigator.of(context).push(MaterialPageRoute(builder: (context) => AddItems(id: item[index].id, action: "edit")));
+                        Navigator.of(context).push(MaterialPageRoute(builder: (context) => AddItems(id: item[index].id, action: "edit", oldName: item[index].name)));
                       },
                     ),
                     IconButton(
